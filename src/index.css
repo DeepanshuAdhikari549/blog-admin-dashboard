@@ -1,0 +1,119 @@
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 28px;
+  border-bottom: 1px solid #334155;
+  background: linear-gradient(90deg, #020617, #020617);
+}
+
+.navbar-left h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.navbar-left p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.role-badge {
+  background: #6366f1;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ===== BLOG CARD ===== */
+.blog-card {
+  background: #020617;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 20px;
+  transition: all 0.25s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.blog-top {
+  margin-bottom: 10px;
+}
+
+.blog-category {
+  font-size: 11px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #1e293b;
+  color: #a5b4fc;
+}
+
+.blog-title {
+  font-size: 17px;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+.blog-description {
+  font-size: 14px;
+  color: #cbd5f5;
+  line-height: 1.6;
+}
+
+.blog-footer {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* ===== BLOG CARD ===== */
+.blog-card {
+  background: #020617;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.blog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 12px;
+}
+
+.blog-header h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.category {
+  background: #1e293b;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #a5b4fc;
+  white-space: nowrap;
+}
+
+.blog-desc {
+  margin: 12px 0;
+  font-size: 14px;
+  color: #cbd5f5;
+  line-height: 1.5;
+}
+
+.blog-footer {
+  font-size: 12px;
+  color: #94a3b8;
+}
